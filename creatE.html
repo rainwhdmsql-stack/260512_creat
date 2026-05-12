@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>create E1. 요소 생성</title>
+  </head>
+  <body>
+    <div id="container">
+      <h1>웹프로그래밍</h1>
+      <!-- p 태그 생성 -->
+      <!-- <P>DOM은 document object model의 줄임말이다.</P> -->
+      <div id="notice">
+        <h1>웹 프로그래밍 연습</h1>
+        <!-- js 출력 <span>안녕하세요</span>-->
+      </div>
+    </div>
+    <script>
+      // p 태그
+      const newP = document.createElement("p");
+      console.log(newP);
+      const txtNode = document.createTextNode(
+        "DOM은 document object model의 줄임말입니다.",
+      );
+      console.log(txtNode);
+
+      //   p 태그에 글자를 넣는다.
+      newP.appendChild(txtNode);
+      //   container 영역안에 p태그 연결
+      document.getElementById("container").appendChild(newP);
+
+      // span 태그
+      const newS = document.createElement("span");
+      console.log(newS);
+      const textNode = document.createTextNode("안녕하세요");
+      //   span 태그 안에 글자 넣기
+      newS.appendChild(textNode);
+      // notice 영역 안에 span 태그 연결
+      document.getElementById("notice").appendChild(newS);
+    </script>
+  </body>
+</html>

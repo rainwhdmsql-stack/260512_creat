@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <ul id="list">
+      <li>item1</li>
+      <li>item2</li>
+      <li>item3</li>
+      <!-- <li>item4
+        <img src="이미지.jpg" alt="인생멋쟁이">
+      </li> -->
+    </ul>
+    <button id="addItemBtn">아이템 추가</button>
+    <script>
+      const addBtn = document.querySelector("#addItemBtn");
+      const list = document.querySelector("#list");
+      addBtn.addEventListener("click", () => {
+        // li태그 생성
+        const newItem = document.createElement("li");
+        console.log(newItem);
+        newItem.textContent = "item4";
+        list.appendChild(newItem);
+        // li 태그에 클래스명 추가
+        newItem.setAttribute("class", "item4");
+        // li 태그에 아이디명 추가
+        newItem.setAttribute("id", "item4");
+        // img 태그 만들기
+        const newImg = document.createElement("img");
+        newImg.setAttribute("src", "life.jpg");
+        newImg.setAttribute("alt", "인생멋쟁이");
+        newImg.setAttribute("id", "img");
+        newItem.appendChild(newImg);
+      });
+    </script>
+  </body>
+</html>
